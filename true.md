@@ -1,13 +1,14 @@
-# Les Porteurs de malédictions
+# Les gardiens — Mini RPG
 
 ## Nature du projet
 
-RPG dark fantasy : chaque PNJ possède un pouvoir (point fort), une malédiction exploitable (point faible), un trésor unique et deux sprites détourés. Exploration, dialogue, ruse, confrontation et inventaire.
+RPG dark fantasy : chaque PNJ possède un pouvoir (point fort), une malédiction exploitable (point faible), un trésor unique et deux sprites détourés. Dialogues IA incarnés, résistance cachée progressive par PNJ, mémoire persistante et inventaire.
 
 ## Public et modération (obligatoire)
 
 - **PEGI** : 16
 - **Permissivité** : Strict
+- **Fusion automatique** : non
 - **Grossièretés** : non
 - **Violence** : oui
 - **Peur / horreur** : oui
@@ -21,10 +22,10 @@ Ambiance sombre et confrontations fictives non graphiques seulement. Aucun gore 
 
 ## Priorités primordiales
 
-- Ajouter les PNJ dans data.json avec tous les champs existants et des identifiants stables. Ajouter les sprites SVG transparents dans assets/. Les actions doivent pouvoir exploiter la malédiction. Le mode local reste utilisable sans IA. OpenRouter est BYOK : clé saisie dans le navigateur, sessionStorage par défaut, localStorage après consentement, possibilité d’oubli. Aucun secret serveur.
-- Projet autonome, HTML/CSS/JS vanilla, sans dépendance npm. Préserver les fonctions jouables et l’accessibilité clavier/mobile.
+- Ajouter les PNJ simples dans data.json (schemaVersion: 2), avec tous les champs, des identifiants stables, personality (personnalité) et resistance (32 à 96). Pas de réplique prédéfinie. Les joueurs discutent librement avec le PNJ incarné par OpenRouter ; sans clé, consulter reste possible mais aucun faux dialogue local ne remplace l’IA. Le moteur de jeu décide des trésors selon une résistance cachée persistante et au moins quatre échanges ; les objets sont uniques. La répétition ne fait pas progresser. Ajouter les sprites SVG transparents dans assets/.
+- OpenRouter est BYOK : bouton OAuth PKCE S256 avec state vérifié, retour vers le jeu, saisie de clé de secours. Réutiliser les clés de la même origine ; sessionStorage par défaut, localStorage après consentement, possibilité d’oubli. Aucun appel payant sans message volontaire du joueur et aucun secret serveur. Les erreurs ne doivent jamais faire progresser la partie.\n- Projet autonome, HTML/CSS/JS vanilla, sans dépendance npm. Préserver les fonctions jouables et l’accessibilité clavier/mobile.
 - Le bouton officiel « Contribuer avec TRUE Protocol » reste unique et visible ; conserver connect.js depuis https://true-protocol.vercel.app et le dépôt https://github.com/trigorstudio/true-preview-dark-fantasy-rpg.
-- Les contributions passent par GitHub. TRUE tente de fusionner automatiquement les contributions approuvées en voie verte ; les autres pull requests ouvertes restent en attente de relecture. Aucun faux bouton ni publication locale présentée comme communautaire.
+- Les contributions passent par GitHub, avec validation humaine avant fusion. Aucun faux bouton ni publication locale présentée comme communautaire.
 - Tout remplacement référence ce qu’il remplace avec supersedes ; l’élément remplacé référence son remplaçant avec replacedBy. Ne pas effacer silencieusement l’historique.
 
 ## Priorités secondaires

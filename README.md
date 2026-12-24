@@ -1,6 +1,6 @@
-# Les Porteurs de malédictions
+# Les gardiens — Mini RPG
 
-RPG dark fantasy : chaque PNJ possède un pouvoir (point fort), une malédiction exploitable (point faible), un trésor unique et deux sprites détourés. Exploration, dialogue, ruse, confrontation et inventaire.
+Six PNJ simples à comprendre : Tom le garde, Rose la jardinière, Paul le chevalier, Lina la marchande, Sam le sonneur et Emma la bibliothécaire. Chaque personnage a sa personnalité, son pouvoir, sa malédiction et un trésor unique, avec deux sprites SVG détourés.
 
 ## Lancer
 
@@ -8,28 +8,40 @@ Node 24 recommandé, sans dépendance à installer.
 
 ```sh
 npm run build
+npm test
 npm start
 ```
 
-Ouvrir http://127.0.0.1:4173. PORT et HOST sont configurables. Ce projet et ses données sont publics ; le portail privé TRUE Space qui le présente est une application distincte.
+Ouvrir http://127.0.0.1:4173. PORT et HOST sont configurables. Ce projet public et le portail privé TRUE Space sont distincts.
+
+## Jouer
+
+Cliquer **Connecter OpenRouter**, puis **Se connecter avec OpenRouter**. Le navigateur utilise OAuth PKCE S256 et un état aléatoire à usage unique, échange le code directement auprès d’OpenRouter puis revient au jeu (ou au portail). Une clé API peut aussi être saisie. Les clés déjà présentes sur cette origine sous true.openrouter.session / true.openrouter.persist sont réutilisées ; une autre origine web ne peut pas les partager. Session par défaut, conservation locale uniquement après consentement, bouton Déconnecter pour oublier la clé. Aucun secret côté serveur.
+
+Écrire au personnage comme dans un chat : Entrée pour envoyer, Maj+Entrée pour une nouvelle ligne. Chaque réponse vient réellement du modèle OpenRouter choisi avec la clé et les crédits du joueur. Aucun appel automatique à l’ouverture, aucune réponse prédéfinie ni repli en faux dialogue hors ligne. Sans clé, on peut consulter les personnages et l’inventaire, mais pas discuter.
+
+Chaque PNJ conserve sa conversation et sa résistance propre dans le navigateur, même après un changement de personnage ou un rechargement. Les bonnes idées usent plus vite sa résistance ; répéter la même phrase ne la réduit pas. Il faut au moins quatre échanges réussis pour obtenir un trésor. Le moteur attribue l’objet une seule fois quand la résistance atteint zéro ; un champ treasureWon ou un score inventé par le modèle n’a aucun pouvoir. Le PNJ peut continuer à discuter après avoir cédé.
+
+La résistance n’est jamais affichée dans l’interface. C’est une mécanique locale de démonstration, pas un score protégé contre l’édition du stockage ou du code par le joueur. Les messages et la progression restent dans ce navigateur ; les messages sont envoyés à OpenRouter pour générer les réponses. Une panne réseau, une erreur de crédit, de modèle ou de format ne change pas la progression et garde le texte à réessayer.
 
 ## Contribuer
 
-Utiliser le **vrai bouton TRUE Protocol** dans la page. Il ouvre le service officiel et cible ce dépôt. L’app GitHub TRUE Protocol doit avoir accès au dépôt dans les installations du propriétaire ; le composant seul ne prouve pas cette autorisation. Lire [true.md](true.md) avant toute contribution. Les modifications partagées sont proposées sur GitHub, pas sauvegardées dans le stockage local des visiteurs.
+Le bouton officiel **Contribuer avec TRUE Protocol** cible ce dépôt. L’app GitHub doit avoir accès au dépôt dans les installations du propriétaire ; le composant seul ne prouve pas cette autorisation. Lire [true.md](true.md).
 
-Ajouter les PNJ dans data.json avec tous les champs existants et des identifiants stables. Ajouter les sprites SVG transparents dans assets/. Les actions doivent pouvoir exploiter la malédiction. Le mode local reste utilisable sans IA. OpenRouter est BYOK : clé saisie dans le navigateur, sessionStorage par défaut, localStorage après consentement, possibilité d’oubli. Aucun secret serveur.
+data.json utilise schemaVersion: 2 : chaque PNJ conserve ses identifiants stables et tous ses champs, dont personality (texte) et resistance (entier de 32 à 96). Aucun greeting scripté. Les trésors existants gardent leurs identifiants pour préserver les inventaires. Ajouter les sprites transparents dans assets/. npm run build les régénère depuis sprites.js.
 
-Les fonctions de jeu et les presets locaux restent dans le navigateur. Aucune synchronisation multijoueur ni contribution communautaire silencieuse. Les clés OpenRouter d’une autre origine web ne sont pas accessibles ici : les saisir une fois sur cette origine. Aucun appel payant n’est effectué sans action du joueur. Les réponses du maître du jeu peuvent échouer si le modèle ou le crédit est indisponible. Les sprites SVG originaux sont transparents ; npm run build les régénère depuis sprites.js.
+Les contributions partagées passent par GitHub avec validation humaine. Pas de publication communautaire dans localStorage. Pas de synchronisation multijoueur.
 
-## Fichiers
+## Technique
 
-- index.html, app.js, style.css, base.css, common.js : interface autonome.
-- data.json : contenu communautaire.
-- server.mjs : serveur statique local sans dépendance.
-- true.md : directives des contributions TRUE.
+- app.js : interface, chat et mémoire par personnage.
+- game.js : appel OpenRouter, personnalité et règles d’attribution des trésors.
+- openrouter.js : connexion navigateur, S256, vérification du retour et stockage de clé.
+- game.test.js / openrouter.test.js : règles, erreurs API et OAuth testés sans clé réelle ni appel payant.
+- server.mjs : serveur statique autonome, CSP limitée au composant officiel TRUE et à OpenRouter.
 
-Le portail recharge le data.json publié sur main avec un cache et un repli local. Son interface embarquée doit être redéployée pour intégrer les modifications de code ou de nouveaux assets ; ce dépôt reste exécutable indépendamment.
+Le portail recharge data.json depuis main avec validation de version et repli embarqué ; avant la fusion des nouvelles données il garde le nouveau codex local. Toute modification d’interface, moteur ou assets exige un redéploiement du portail. Son mode Workspace peut initialiser une session sur la page du callback RPG derrière son proxy authentifié, car son cookie Strict ne revient pas lors de la navigation depuis OpenRouter. Le mode à mot de passe reste fermé ; utiliser la saisie de clé dans ce mode.
 
 ## Licence
 
-[GNU AGPL-3.0-only](LICENSE). Les illustrations originales sont sous la même licence.
+[GNU AGPL-3.0-only](LICENSE), illustrations comprises.
