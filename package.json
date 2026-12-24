@@ -1,0 +1,13 @@
+{
+  "name": "true-preview-dark-fantasy-rpg",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "build": "node make-sprites.mjs && node --check app.js && node --check common.js && node --check server.mjs"
+  }
+}
