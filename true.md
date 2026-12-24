@@ -8,7 +8,7 @@ RPG dark fantasy : chaque PNJ possède un pouvoir (point fort), une malédiction
 
 - **PEGI** : 16
 - **Permissivité** : Strict
-- **Fusion automatique** : non
+- **Fusion automatique** : oui
 - **Grossièretés** : non
 - **Violence** : oui
 - **Peur / horreur** : oui
@@ -25,7 +25,7 @@ Ambiance sombre et confrontations fictives non graphiques seulement. Aucun gore 
 - Ajouter les PNJ dans data.json avec tous les champs existants et des identifiants stables. Ajouter les sprites SVG transparents dans assets/. Les actions doivent pouvoir exploiter la malédiction. Le mode local reste utilisable sans IA. OpenRouter est BYOK : clé saisie dans le navigateur, sessionStorage par défaut, localStorage après consentement, possibilité d’oubli. Aucun secret serveur.
 - Projet autonome, HTML/CSS/JS vanilla, sans dépendance npm. Préserver les fonctions jouables et l’accessibilité clavier/mobile.
 - Le bouton officiel « Contribuer avec TRUE Protocol » reste unique et visible ; conserver connect.js depuis https://true-protocol.vercel.app et le dépôt https://github.com/trigorstudio/true-preview-dark-fantasy-rpg.
-- Les contributions passent par GitHub, avec validation humaine avant fusion. Aucun faux bouton ni publication locale présentée comme communautaire.
+- Les contributions passent par GitHub. TRUE tente de fusionner automatiquement les contributions approuvées en voie verte ; les autres pull requests ouvertes restent en attente de relecture. Aucun faux bouton ni publication locale présentée comme communautaire.
 - Tout remplacement référence ce qu’il remplace avec supersedes ; l’élément remplacé référence son remplaçant avec replacedBy. Ne pas effacer silencieusement l’historique.
 
 ## Priorités secondaires
