@@ -5,7 +5,7 @@ import { OpenRouterSession } from './openrouter.js';
 const auth = new OpenRouterSession();
 const asset = path => /^assets\/[a-z0-9-]+\.svg$/.test(path || '') ? `./${path}` : './assets/lysandre.svg';
 const image = (c, treasure = false) => `<img src="${asset(treasure ? c.treasure.sprite : c.sprite)}" alt="${esc(treasure ? c.treasure.name : c.name)}" loading="lazy">`;
-let data, current, busy = false;
+let data = { characters: [] }, current, busy = false;
 const savedProgress = readStore('rpg.encounters.v2', {});
 const encounters = savedProgress && typeof savedProgress === 'object' && !Array.isArray(savedProgress) ? savedProgress : {};
 const savedInventory = readStore('rpg.inventory', []);
@@ -63,7 +63,7 @@ function encounter(c) {
   aiStatus(); tab('explore');
 }
 function wander() {
-  if (busy) return;
+  if (busy || !data.characters.length) return;
   const choices = data.characters.filter(c => c.id !== current?.id);
   encounter(choices[Math.floor(Math.random() * choices.length)] || data.characters[0]);
 }
@@ -137,12 +137,15 @@ $('#forget-key').onclick = () => { auth.forget(); $('#openrouter-key').value = '
 let callbackError = '';
 const callbackUrl = location.href, callback = new URL(callbackUrl);
 if (callback.searchParams.has('code') || callback.searchParams.has('error')) {
+  $('#configure-key').disabled = true;
+  $('#ai-status').textContent = 'Connexion OpenRouter…';
   for (const p of ['code', 'state', 'error', 'error_description']) callback.searchParams.delete(p);
   window.history.replaceState(null, '', callback.href);
   try {
     const returnTo = await auth.complete(callbackUrl);
     if (returnTo && returnTo !== callback.href) window.location.replace(returnTo);
   } catch { callbackError = 'Connexion OpenRouter échouée. Reconnecte-toi ou utilise ta clé API.'; }
+  finally { $('#configure-key').disabled = false; }
 }
 try {
   data = await loadData();
