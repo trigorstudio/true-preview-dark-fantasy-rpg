@@ -8,7 +8,6 @@ RPG dark fantasy : chaque PNJ possède un pouvoir (point fort), une malédiction
 
 - **PEGI** : 16
 - **Permissivité** : Strict
-- **Fusion automatique** : oui
 - **Grossièretés** : non
 - **Violence** : oui
 - **Peur / horreur** : oui
