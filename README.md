@@ -1,6 +1,6 @@
-# Les gardiens — Mini RPG
+# Les gardiens des reliques
 
-Six PNJ simples à comprendre : Tom le garde, Rose la jardinière, Paul le chevalier, Lina la marchande, Sam le sonneur et Emma la bibliothécaire. Chaque personnage a sa personnalité, son pouvoir, sa malédiction et un trésor unique, avec deux sprites SVG détourés.
+Six PNJ simples à comprendre : Tom le garde, Rose la jardinière, Paul le chevalier, Lina la marchande, Sam le sonneur et Emma la bibliothécaire. Chaque personnage a sa personnalité, son pouvoir, sa malédiction et un trésor unique, avec un portrait de buste et une relique générés avec Muse Image, détourés en PNG transparent.
 
 ## Lancer
 
@@ -28,7 +28,7 @@ La résistance n’est jamais affichée dans l’interface. C’est une mécaniq
 
 Le bouton officiel **Contribuer avec TRUE Protocol** cible ce dépôt. L’app GitHub doit avoir accès au dépôt dans les installations du propriétaire ; le composant seul ne prouve pas cette autorisation. Lire [true.md](true.md).
 
-data.json utilise schemaVersion: 2 : chaque PNJ conserve ses identifiants stables et tous ses champs, dont personality (texte) et resistance (entier de 32 à 96). Aucun greeting scripté. Les trésors existants gardent leurs identifiants pour préserver les inventaires. Ajouter les sprites transparents dans assets/. npm run build les régénère depuis sprites.js.
+data.json utilise schemaVersion: 2 : chaque PNJ conserve ses identifiants stables et tous ses champs, dont personality (texte) et resistance (entier de 32 à 96). Un champ greeting donne son accroche à la rencontre ; les réponses suivantes restent de vrais dialogues IA. Les trésors existants gardent leurs identifiants pour préserver les inventaires. Ajouter les sprites transparents dans assets/. npm run build vérifie ces PNG sans les écraser. Les visuels sont générés avec meta/muse-image via ImageRouter puis détourés localement avec rembg.
 
 Les contributions partagées passent par GitHub avec validation humaine. Pas de publication communautaire dans localStorage. Pas de synchronisation multijoueur.
 
