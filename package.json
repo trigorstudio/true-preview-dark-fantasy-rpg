@@ -8,7 +8,7 @@
   },
   "scripts": {
     "start": "node server.mjs",
-    "build": "node make-sprites.mjs && node --check app.js && node --check common.js && node --check game.js && node --check openrouter.js && node --check server.mjs",
-    "test": "node --test game.test.js openrouter.test.js"
+    "build": "node make-sprites.mjs && node --check app.js && node --check encounters.js && node --check common.js && node --check game.js && node --check openrouter.js && node --check server.mjs",
+    "test": "node --test game.test.js encounters.test.js openrouter.test.js"
   }
 }

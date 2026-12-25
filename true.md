@@ -1,4 +1,4 @@
-# Les gardiens — Mini RPG
+# Les gardiens des reliques
 
 ## Nature du projet
 
@@ -22,7 +22,7 @@ Ambiance sombre et confrontations fictives non graphiques seulement. Aucun gore 
 
 ## Priorités primordiales
 
-- Ajouter les PNJ simples dans data.json (schemaVersion: 2), avec tous les champs, des identifiants stables, personality (personnalité) et resistance (32 à 96). Pas de réplique prédéfinie. Les joueurs discutent librement avec le PNJ incarné par OpenRouter ; sans clé, consulter reste possible mais aucun faux dialogue local ne remplace l’IA. Le moteur de jeu décide des trésors selon une résistance cachée persistante et au moins quatre échanges ; les objets sont uniques. La répétition ne fait pas progresser. Ajouter les sprites SVG transparents dans assets/.
+- Ajouter les PNJ simples dans data.json (schemaVersion: 2), avec tous les champs, des identifiants stables, personality (personnalité) et resistance (32 à 96). Un champ greeting contient une accroche courte et propre au PNJ ; aucune autre réplique prédéfinie. Les joueurs discutent librement avec le PNJ incarné par OpenRouter ; sans clé, consulter reste possible mais aucun faux dialogue local ne remplace l’IA. Le moteur de jeu décide des trésors selon une résistance cachée persistante et au moins quatre échanges ; les objets sont uniques. La répétition ne fait pas progresser. Ajouter dans assets/ un portrait de buste (upper body) généré avec Muse Image et une relique distincte, tous deux détourés en PNG transparent. Ne pas remplacer les PNG par des SVG procéduraux. La rencontre propose trois PNJ ; Randomiser en propose trois autres sans doublon, sans registre ni compteur révélant leur nombre total.
 - OpenRouter est BYOK : bouton OAuth PKCE S256 avec state vérifié, retour vers le jeu, saisie de clé de secours. Réutiliser les clés de la même origine ; sessionStorage par défaut, localStorage après consentement, possibilité d’oubli. Aucun appel payant sans message volontaire du joueur et aucun secret serveur. Les erreurs ne doivent jamais faire progresser la partie.\n- Projet autonome, HTML/CSS/JS vanilla, sans dépendance npm. Préserver les fonctions jouables et l’accessibilité clavier/mobile.
 - Le bouton officiel « Contribuer avec TRUE Protocol » reste unique et visible ; conserver connect.js depuis https://true-protocol.vercel.app et le dépôt https://github.com/trigorstudio/true-preview-dark-fantasy-rpg.
 - Les contributions passent par GitHub, avec validation humaine avant fusion. Aucun faux bouton ni publication locale présentée comme communautaire.
