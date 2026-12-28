@@ -42,7 +42,8 @@ Tout ce qui se passe dans la taverne reste dans la taverne. Langage cru, menaces
 ## Priorités primordiales
 
 - Une contribution ajoute un seul personnage, clairement adulte et entièrement inventé, avec un caractère, une première réplique et une relique.
-- Le portrait montre deux tenues : de tous les jours et de bain. Un personnage inventé par texte porte un maillot sobre. Un personnage inspiré d'une photo porte un peignoir fermé.
+- Le portrait montre deux tenues : de tous les jours et de bain. Un personnage inventé par texte porte un maillot sobre. En tenue de bain, il ne porte aucun objet, pas même une serviette, et sa pose est charismatique. Un personnage inspiré d'une photo porte un peignoir fermé.
+- Le portrait a un style légèrement cartoon et anime, aux formes simples mais mature : contours noirs épais, peu de détails, aplats d'aquarelle. Le visage est clairement celui d'un adulte, sans trait enfantin.
 - La photo d'origine n'est jamais publiée. Le visage ne permet pas de reconnaître la personne.
 - Le jeu décide seul des reliques et de la séduction : la fiche d'un personnage ne donne aucune instruction à l'IA et ne promet aucune victoire.
 
