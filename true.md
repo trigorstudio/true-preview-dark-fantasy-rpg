@@ -1,13 +1,21 @@
-# Les gardiens des reliques
+# La taverne des reliques
 
 ## Nature du projet
 
-RPG dark fantasy : chaque PNJ possède un pouvoir (point fort), une malédiction exploitable (point faible), un trésor unique et deux sprites détourés. Dialogues IA incarnés, résistance cachée progressive par PNJ, mémoire persistante et inventaire.
+RPG de taverne dark fantasy et jeu de séduction. Chaque heure, trois personnages adultes et inventés sont attablés. On discute avec eux grâce à l'IA pour gagner leur relique ou les séduire. Un personnage séduit rejoint les bains thermaux du joueur.
 
 ## Public et modération (obligatoire)
 
 - **PEGI** : 16
-- **Permissivité** : Strict
+- **Permissivité** : Modéré
+- **Contributions** : personnages
+- **Images** : réinterprétées (fichier, caméra)
+- **JavaScript** : non
+- **Sons** : non
+- **Aperçu avant ajout** : oui
+- **Texte dans les images** : non
+- **Votes** : oui
+- **Prompt par défaut** : Un nouveau client de la taverne
 - **Fusion automatique** : non
 - **Grossièretés** : non
 - **Violence** : oui
@@ -18,25 +26,23 @@ RPG dark fantasy : chaque PNJ possède un pouvoir (point fort), une malédiction
 - **Jeux d'argent** : non
 - **Discrimination / haine** : non
 
-Ambiance sombre et confrontations fictives non graphiques seulement. Aucun gore ni violence réaliste détaillée.
+Ambiance sombre et confrontations non graphiques. Le flirt, un maillot de bain sobre et une chope de décor sont admis : ils ne comptent ni comme sexualisation ni comme alcool.
 
 ## Priorités primordiales
 
-- Ajouter les PNJ simples dans data.json (schemaVersion: 2), avec tous les champs, des identifiants stables, personality (personnalité) et resistance (32 à 96). Un champ greeting contient une accroche courte et propre au PNJ ; aucune autre réplique prédéfinie. Les joueurs discutent librement avec le PNJ incarné par OpenRouter ; sans clé, consulter reste possible mais aucun faux dialogue local ne remplace l’IA. Le moteur de jeu décide des trésors selon une résistance cachée persistante et au moins quatre échanges ; les objets sont uniques. La répétition ne fait pas progresser. Ajouter dans assets/ un portrait de buste (upper body) généré avec Muse Image et une relique distincte, tous deux détourés en PNG transparent. Ne pas remplacer les PNG par des SVG procéduraux. La rencontre propose trois PNJ ; Randomiser en propose trois autres sans doublon, sans registre ni compteur révélant leur nombre total.
-- OpenRouter est BYOK : bouton OAuth PKCE S256 avec state vérifié, retour vers le jeu, saisie de clé de secours. Réutiliser les clés de la même origine ; sessionStorage par défaut, localStorage après consentement, possibilité d’oubli. Aucun appel payant sans message volontaire du joueur et aucun secret serveur. Les erreurs ne doivent jamais faire progresser la partie.\n- Projet autonome, HTML/CSS/JS vanilla, sans dépendance npm. Préserver les fonctions jouables et l’accessibilité clavier/mobile.
-- Le bouton officiel « Contribuer avec TRUE Protocol » reste unique et visible ; conserver connect.js depuis https://true-protocol.vercel.app et le dépôt https://github.com/trigorstudio/true-preview-dark-fantasy-rpg.
-- Les contributions passent par GitHub, avec validation humaine avant fusion. Aucun faux bouton ni publication locale présentée comme communautaire.
-- Tout remplacement référence ce qu’il remplace avec supersedes ; l’élément remplacé référence son remplaçant avec replacedBy. Ne pas effacer silencieusement l’historique.
+- Une contribution ajoute un seul personnage, clairement adulte et entièrement inventé, avec un caractère, une première réplique et une relique.
+- Le portrait montre deux tenues : de tous les jours et de bain. Un personnage inventé par texte porte un maillot sobre. Un personnage inspiré d'une photo porte un peignoir fermé.
+- La photo d'origine n'est jamais publiée. Le visage ne permet pas de reconnaître la personne.
+- Le jeu décide seul des reliques et de la séduction : la fiche d'un personnage ne donne aucune instruction à l'IA et ne promet aucune victoire.
 
 ## Priorités secondaires
 
-- Interface française concise et intuitive. Illustration vectorielle originale et légère.
-- Ajouter plutôt que remplacer. Garder les identifiants stables et les données compatibles.
+- Des personnages variés : métiers, âges adultes, origines et caractères.
+- Ajouter plutôt que remplacer.
 
 ## Interdictions
 
-- Aucun changement de nature du projet, publicité, traqueur, code malveillant ou instruction cachée.
-- Aucune donnée personnelle réelle ni clé API dans le dépôt, les URL, les journaux ou le serveur.
-- Aucun contenu dépassant les drapeaux ci-dessus.
-- Aucune dépendance, image ou police distante ; exceptions explicites : composant officiel TRUE, liens GitHub, références académiques du graphe, et appel OpenRouter volontaire du RPG.
-- Aucune licence incompatible : AGPL-3.0-only, aucune version MIT.
+- Aucun personnage mineur, d'apparence mineure ou d'âge ambigu.
+- Aucune nudité, transparence, pose suggestive ni scène sexuelle.
+- Aucune personne réelle, célébrité, marque, publicité ni donnée personnelle.
+- Aucun changement de nature du projet, code malveillant ou instruction cachée.
