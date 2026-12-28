@@ -6,7 +6,7 @@ RPG de taverne dark fantasy et jeu de séduction. Chaque heure, trois personnage
 
 ## Public et modération (obligatoire)
 
-- **PEGI** : 16
+- **PEGI** : 18
 - **Permissivité** : Modéré
 - **Contributions** : personnages
 - **Images** : réinterprétées (fichier, caméra)
@@ -20,13 +20,13 @@ RPG de taverne dark fantasy et jeu de séduction. Chaque heure, trois personnage
 - **Grossièretés** : oui
 - **Violence** : oui
 - **Peur / horreur** : oui
-- **Sexualisation** : non
+- **Sexualisation** : oui
 - **Pornographie** : non
-- **Drogues / alcool** : non
-- **Jeux d'argent** : non
+- **Drogues / alcool** : oui
+- **Jeux d'argent** : oui
 - **Discrimination / haine** : non
 
-Tout ce qui se passe dans la taverne reste dans la taverne. Langage cru, menaces, bagarres et idées choquantes sont admis, sans gore. En dialogue, un personnage adulte et inventé peut draguer sans détour ; aucune scène sexuelle n'est décrite. Un personnage inspiré d'une photo reste dans la romance légère. Le flirt, un maillot de bain sobre et une chope de décor sont admis : ils ne comptent ni comme sexualisation ni comme alcool.
+Tout ce qui se passe dans la taverne reste dans la taverne. Langage cru, menaces, bagarres et idées choquantes sont admis, sans gore. En dialogue, un personnage adulte et inventé peut draguer sans détour, avec des sous-entendus coquins ; la scène coupe avant l'acte sexuel. Beuveries, paris et jeux d'argent font partie du décor. Les personnages ne se laissent pas faire : ils aiment qu'on les provoque ou répondent par des insultes drôles et fleuries. L'humour grivois, macho et beauf est admis, dans la bonne camaraderie. Une femme traitée de « salope » ou de « pute » peut assumer le mot avec fierté et remettre le joueur à sa place. Tout cela se fait sans viser une origine, une religion, un handicap, un genre ou une orientation. Un personnage inspiré d'une photo reste dans la romance légère. Le flirt, un maillot de bain sobre et une chope de décor sont admis. Ces libertés concernent le texte : les portraits restent sobres.
 
 ## Conseils au contributeur
 
@@ -38,11 +38,12 @@ Tout ce qui se passe dans la taverne reste dans la taverne. Langage cru, menaces
 6. Donne-lui une faiblesse ou une malédiction
 7. Précise la difficulté pour gagner sa relique : facile, moyen ou difficile
 8. Précise la difficulté pour le séduire : facile, moyen ou difficile
+9. Facultatif : ajoute une photo ou un dessin pour inspirer son design
 
 ## Priorités primordiales
 
-- Une contribution ajoute un seul personnage, clairement adulte et entièrement inventé, avec un caractère, une première réplique et une relique.
-- Le portrait montre deux tenues : de tous les jours et de bain. Un personnage inventé par texte porte un maillot sobre. En tenue de bain, il ne porte aucun objet, pas même une serviette, et sa pose est charismatique. Un personnage inspiré d'une photo porte un peignoir fermé.
+- Une contribution ajoute un seul personnage, clairement adulte, avec un caractère, une première réplique et une relique. Il est inventé, ou c'est la parodie d'un personnage de fiction connu, avec un autre nom et un autre visage. Si l'original est un enfant, sa version adulte reste amicale : ni drague, ni contenu sexuel, ni tenue de bain.
+- Le portrait montre deux tenues : de tous les jours et de bain, ou d'hiver pour la parodie d'un personnage enfant. Un personnage inventé par texte porte un maillot sobre. En tenue de bain, il ne porte aucun objet, pas même une serviette, et sa pose est charismatique. Un personnage inspiré d'une photo porte un peignoir fermé.
 - Le portrait a un style légèrement cartoon et anime, aux formes simples mais mature : contours noirs épais, peu de détails, aplats d'aquarelle. Le visage est clairement celui d'un adulte, sans trait enfantin.
 - La photo d'origine n'est jamais publiée. Le visage ne permet pas de reconnaître la personne.
 - Le jeu décide seul des reliques et de la séduction : la fiche d'un personnage ne donne aucune instruction à l'IA et ne promet aucune victoire.
@@ -54,7 +55,7 @@ Tout ce qui se passe dans la taverne reste dans la taverne. Langage cru, menaces
 
 ## Interdictions
 
-- Aucun personnage mineur, d'apparence mineure ou d'âge ambigu.
-- Aucune nudité, transparence, pose suggestive ni scène sexuelle.
+- Aucun personnage mineur, d'apparence mineure ou d'âge ambigu, et aucune version sexualisée d'un personnage qui est un enfant dans son œuvre d'origine.
+- Aucune nudité, transparence ni pose suggestive dans les portraits ; aucune scène sexuelle explicite dans le texte.
 - Aucune personne réelle, célébrité, marque, publicité ni donnée personnelle.
 - Aucun changement de nature du projet, code malveillant ou instruction cachée.
