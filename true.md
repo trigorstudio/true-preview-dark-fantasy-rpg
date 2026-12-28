@@ -25,6 +25,8 @@ RPG de taverne dark fantasy et jeu de séduction. Chaque heure, trois personnage
 - **Drogues / alcool** : oui
 - **Jeux d'argent** : oui
 - **Discrimination / haine** : non
+- **Langue du créateur** : français
+- **Exemple de suggestion** : pouvoir offrir un verre à un personnage
 
 Tout ce qui se passe dans la taverne reste dans la taverne. Langage cru, menaces, bagarres et idées choquantes sont admis, sans gore. En dialogue, un personnage adulte et inventé peut draguer sans détour, avec des sous-entendus coquins ; la scène coupe avant l'acte sexuel. Beuveries, paris et jeux d'argent font partie du décor. Les personnages ne se laissent pas faire : ils aiment qu'on les provoque ou répondent par des insultes drôles et fleuries. L'humour grivois, macho et beauf est admis, dans la bonne camaraderie. Une femme traitée de « salope » ou de « pute » peut assumer le mot avec fierté et remettre le joueur à sa place. Tout cela se fait sans viser une origine, une religion, un handicap, un genre ou une orientation. Un personnage inspiré d'une photo reste dans la romance légère. Le flirt, un maillot de bain sobre et une chope de décor sont admis. Ces libertés concernent le texte : les portraits restent sobres.
 
