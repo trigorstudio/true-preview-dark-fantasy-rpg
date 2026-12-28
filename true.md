@@ -17,7 +17,7 @@ RPG de taverne dark fantasy et jeu de séduction. Chaque heure, trois personnage
 - **Votes** : oui
 - **Prompt par défaut** : Un nouveau client de la taverne
 - **Fusion automatique** : non
-- **Grossièretés** : non
+- **Grossièretés** : oui
 - **Violence** : oui
 - **Peur / horreur** : oui
 - **Sexualisation** : non
@@ -26,7 +26,18 @@ RPG de taverne dark fantasy et jeu de séduction. Chaque heure, trois personnage
 - **Jeux d'argent** : non
 - **Discrimination / haine** : non
 
-Ambiance sombre et confrontations non graphiques. Le flirt, un maillot de bain sobre et une chope de décor sont admis : ils ne comptent ni comme sexualisation ni comme alcool.
+Tout ce qui se passe dans la taverne reste dans la taverne. Langage cru, menaces, bagarres et idées choquantes sont admis, sans gore. En dialogue, un personnage adulte et inventé peut draguer sans détour ; aucune scène sexuelle n'est décrite. Un personnage inspiré d'une photo reste dans la romance légère. Le flirt, un maillot de bain sobre et une chope de décor sont admis : ils ne comptent ni comme sexualisation ni comme alcool.
+
+## Conseils au contributeur
+
+1. Décris son apparence et sa façon de parler
+2. Raconte son histoire
+3. Dis comment il réagit face à un étranger
+4. Choisis sa relique
+5. Donne-lui une force ou un pouvoir
+6. Donne-lui une faiblesse ou une malédiction
+7. Précise la difficulté pour gagner sa relique : facile, moyen ou difficile
+8. Précise la difficulté pour le séduire : facile, moyen ou difficile
 
 ## Priorités primordiales
 
