@@ -16,7 +16,7 @@ RPG de taverne dark fantasy et jeu de séduction. Chaque heure, trois personnage
 - **Texte dans les images** : non
 - **Votes** : oui
 - **Prompt par défaut** : Un nouveau client de la taverne
-- **Fusion automatique** : non
+- **Fusion automatique** : oui
 - **Grossièretés** : oui
 - **Violence** : oui
 - **Peur / horreur** : oui
